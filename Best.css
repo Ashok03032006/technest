@@ -1,0 +1,64 @@
+.best-seller{
+    margin-left: 3vw;
+    margin-right: 3vw;
+    height: 300px;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+
+.card{
+    height: 100%;
+    width: 200px;
+    background-position: center;
+    background-size: cover;
+    border-radius: 5px;
+    display: flex;
+    align-items: end;
+    justify-content: start;
+    color: white;
+    flex-direction: column;
+    font-size: 20px;
+    padding: 10px;
+    background-repeat: no-repeat;
+    box-shadow: 0 8px 12px rgba(0, 0, 0, 0.12),
+        0 16px 24px rgba(0, 0, 0, 0.08);
+}
+.card button{
+    position: absolute;
+    bottom: 3%;
+    height: 30px;
+    width: 100px;
+    align-content: center;
+    left: 3%;
+    background-color: red;
+    border: none;
+    outline: none;
+    border-radius: 5px;
+    color: white;
+}
+
+@media (max-width:600px) {
+    .best-seller{
+        height: 185px;
+
+    }
+    .card{
+        width: 113px;
+        font-size: 11px;
+    }
+    .card button{
+        height: 13%;
+        width: 61%;
+        font-size: 13px;
+    }
+}
+@media (max-Width:400px) {
+    .card{
+        width: 110px;
+        font-size: 11px;
+    }
+    .best-seller{
+        height: 180px;
+    }
+    
+}

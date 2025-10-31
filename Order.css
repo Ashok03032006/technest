@@ -1,0 +1,111 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.detail{
+    height: 80vh;
+    width: 100vw;
+    border: 5px solid #2A6666;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* padding: 2px; */
+    
+}
+.images{
+  height: 100%;
+  width: 50vw;
+  background-color: white;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.placing{
+    height: 100%;
+    width: 50vw;
+    background-color: #2A6666;
+    display: flex;
+    /* align-items: center; */
+    /* justify-content: space-around; */
+    flex-direction: column;
+    color: white;
+    padding: 20px;
+    padding-top: 40px;
+    font-size: 20px;
+    line-height: 30px;
+}
+.placing hr{
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+.placing button{
+    height: 30px;
+    font-size: 20px;
+    background-color: #fff;
+    color: black;
+    outline: none;
+    border: none;
+}
+.order{
+    margin-top: 20px;
+
+}
+.colors{
+    height: 19%;
+    width: 100%;
+    padding-top: 30px;
+
+}
+.colors div {
+    width: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.quantity{
+    line-height: 20px;
+    width: 100%;
+    display: flex;
+    gap: 20px;
+    flex-direction: column;
+    margin-bottom: 29px;
+    margin-top: 21px;
+}
+.quantity button{
+    width: 30px;
+    height: 100%;
+    font-size: 20px;
+}
+.quantity .q{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    height: 30px;
+    width: 20%;
+    align-content: center;
+
+}
+
+
+@media (max-width:900px) {
+    .detail{
+        flex-direction: column;
+        height: unset;
+        padding: 0;
+    }
+    .images{
+        height:400px;
+        width: 100%;
+    }
+    .placing{
+        height: 60%;
+        width: 100%;
+    }
+    .colors div{
+        width: 100%;
+    }
+    .quantity .q{
+        width: 40%;
+    }
+}

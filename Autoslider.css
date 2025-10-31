@@ -1,0 +1,94 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.swiper{
+    height: 60vh;
+    margin-right: 3vw;
+    margin-left: 3vw;
+    
+}
+.Aslider{
+    width: 100%;
+    height: 100%;
+    /* background-color: #2A6666; */
+    background: linear-gradient(135deg, #0A0F0D, #2D4F4A, #8DB1A4);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.text{
+    height: 100%;
+    width: 50%;
+    align-content: center;
+    position: absolute;
+    top: 0;
+    font-size: 30px;
+}
+.text h1{
+    color: white;
+    width: 100%;
+    font-size: 8rem;
+}
+.text button{
+    height: 35px;
+    width: 110px;
+    background-color: red;
+    color: white;
+    align-content: center;
+    font-size: 15px;
+    outline: none;
+    border: none;
+    border-radius: 5px;
+    margin-top: 10px;
+    
+}
+.text button:hover{
+    scale: 1.1;
+}
+.poster{
+    height: 400px;
+    width: 400px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    position: absolute;
+    z-index: 2;
+    right: 20vw;
+    filter: drop-shadow(0 8px 12px rgba(0,0,0,0.4));
+}
+.shade{
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 50%;
+    background:linear-gradient(to top, #111521 10%, rgba(17,21,33,0.8) 30%, rgba(17,21,33,0.4) 70%, rgba(17,21,33,0) 100%);
+    z-index: 3;
+}
+
+
+@media (max-width:600px) {
+    .swiper{
+        height: 40vh;
+    }
+    .text{
+        font-size: 15px;
+        width: 100%;
+        padding-left: 20px;
+    }
+    .text h1{
+        font-size: 58px;
+    }
+    .text button{
+        height: 23px;
+        width: 85px;
+        font-size: 11px;
+    }
+    .poster{
+        height: 150px;
+        width: 150px;
+    }
+    .swiper-button-prev, .swiper-button-next{
+        display: none;
+    }
+}
